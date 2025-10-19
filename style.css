@@ -1,0 +1,29 @@
+header{
+    height: 280px;
+    width: auto;
+    background-color: #0C5585;
+}
+header img{
+    margin-top: 129px;
+    margin-left: 500px;
+}
+header ul{
+    margin-top: 53px;
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 40px;
+    color: white;
+    font-size: 14px;
+    justify-content: center;
+    
+}
+.blue img{
+  width: 100%;
+}
+.round-img{
+    height: 243px;
+    width: 243px;
+    border: 1px solid blue;
+}
+
